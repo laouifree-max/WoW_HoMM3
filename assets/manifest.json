@@ -1244,55 +1244,55 @@
       "file": "creatures/merc_apothecary.webp",
       "width": 349,
       "height": 440,
-      "size": 58516
+      "size": 64284
     },
     "creatures/merc_grunt.webp": {
       "file": "creatures/merc_grunt.webp",
       "width": 408,
       "height": 440,
-      "size": 58220
+      "size": 63988
     },
     "creatures/merc_guard.webp": {
       "file": "creatures/merc_guard.webp",
       "width": 394,
       "height": 440,
-      "size": 63300
+      "size": 69068
     },
     "creatures/merc_headhunter.webp": {
       "file": "creatures/merc_headhunter.webp",
       "width": 337,
       "height": 440,
-      "size": 61602
+      "size": 67370
     },
     "creatures/merc_ogre.webp": {
       "file": "creatures/merc_ogre.webp",
       "width": 421,
       "height": 440,
-      "size": 57658
+      "size": 63426
     },
     "creatures/merc_priestess.webp": {
       "file": "creatures/merc_priestess.webp",
       "width": 334,
       "height": 440,
-      "size": 62244
+      "size": 68012
     },
     "creatures/merc_rifleman.webp": {
       "file": "creatures/merc_rifleman.webp",
       "width": 444,
       "height": 440,
-      "size": 63872
+      "size": 69640
     },
     "creatures/merc_tauren.webp": {
       "file": "creatures/merc_tauren.webp",
       "width": 418,
       "height": 440,
-      "size": 68142
+      "size": 73910
     },
     "creatures/merc_wildhammer.webp": {
       "file": "creatures/merc_wildhammer.webp",
       "width": 417,
       "height": 440,
-      "size": 73594
+      "size": 79362
     },
     "creatures/moam.webp": {
       "file": "creatures/moam.webp",
@@ -1363,7 +1363,7 @@
       "file": "creatures/nightsaber.webp",
       "width": 500,
       "height": 440,
-      "size": 66806
+      "size": 72574
     },
     "creatures/noth.webp": {
       "file": "creatures/noth.webp",
@@ -1684,7 +1684,7 @@
       "file": "creatures/tallstrider.webp",
       "width": 386,
       "height": 440,
-      "size": 45008
+      "size": 50776
     },
     "creatures/targorr.webp": {
       "file": "creatures/targorr.webp",
@@ -1805,7 +1805,7 @@
       "file": "creatures/voidwalker.webp",
       "width": 420,
       "height": 440,
-      "size": 76848
+      "size": 82616
     },
     "creatures/voodooTotem.webp": {
       "file": "creatures/voodooTotem.webp",
@@ -4531,6 +4531,16 @@
       "file": "map/mo_zeppelin.webp",
       "width": 105,
       "height": 200
+    },
+    "map/twilight.webp": {
+      "file": "map/twilight.webp",
+      "width": 1672,
+      "height": 941
+    },
+    "map/wildlands.webp": {
+      "file": "map/wildlands.webp",
+      "width": 1254,
+      "height": 1254
     },
     "props/bone_pile.webp": {
       "file": "props/bone_pile.webp",
