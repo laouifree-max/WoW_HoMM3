@@ -140,6 +140,131 @@
       "type": "audio",
       "size": 3494616
     },
+    "audio/world/anvil.ogg": {
+      "file": "audio/world/anvil.ogg",
+      "type": "audio",
+      "size": 5859
+    },
+    "audio/world/bark.ogg": {
+      "file": "audio/world/bark.ogg",
+      "type": "audio",
+      "size": 25168
+    },
+    "audio/world/blizzard.ogg": {
+      "file": "audio/world/blizzard.ogg",
+      "type": "audio",
+      "size": 152719
+    },
+    "audio/world/brook.ogg": {
+      "file": "audio/world/brook.ogg",
+      "type": "audio",
+      "size": 171550
+    },
+    "audio/world/cricket.ogg": {
+      "file": "audio/world/cricket.ogg",
+      "type": "audio",
+      "size": 145833
+    },
+    "audio/world/crow.ogg": {
+      "file": "audio/world/crow.ogg",
+      "type": "audio",
+      "size": 38895
+    },
+    "audio/world/drops.ogg": {
+      "file": "audio/world/drops.ogg",
+      "type": "audio",
+      "size": 154675
+    },
+    "audio/world/fountain.ogg": {
+      "file": "audio/world/fountain.ogg",
+      "type": "audio",
+      "size": 169078
+    },
+    "audio/world/grove.ogg": {
+      "file": "audio/world/grove.ogg",
+      "type": "audio",
+      "size": 194715
+    },
+    "audio/world/gull.ogg": {
+      "file": "audio/world/gull.ogg",
+      "type": "audio",
+      "size": 15837
+    },
+    "audio/world/gulls.ogg": {
+      "file": "audio/world/gulls.ogg",
+      "type": "audio",
+      "size": 12598
+    },
+    "audio/world/hearth.ogg": {
+      "file": "audio/world/hearth.ogg",
+      "type": "audio",
+      "size": 175228
+    },
+    "audio/world/hound.ogg": {
+      "file": "audio/world/hound.ogg",
+      "type": "audio",
+      "size": 33294
+    },
+    "audio/world/leaves.ogg": {
+      "file": "audio/world/leaves.ogg",
+      "type": "audio",
+      "size": 132753
+    },
+    "audio/world/locomotive.ogg": {
+      "file": "audio/world/locomotive.ogg",
+      "type": "audio",
+      "size": 61302
+    },
+    "audio/world/mare.ogg": {
+      "file": "audio/world/mare.ogg",
+      "type": "audio",
+      "size": 27118
+    },
+    "audio/world/oak.ogg": {
+      "file": "audio/world/oak.ogg",
+      "type": "audio",
+      "size": 38520
+    },
+    "audio/world/owl.ogg": {
+      "file": "audio/world/owl.ogg",
+      "type": "audio",
+      "size": 37472
+    },
+    "audio/world/rain.ogg": {
+      "file": "audio/world/rain.ogg",
+      "type": "audio",
+      "size": 163105
+    },
+    "audio/world/rook.ogg": {
+      "file": "audio/world/rook.ogg",
+      "type": "audio",
+      "size": 44655
+    },
+    "audio/world/rumble.ogg": {
+      "file": "audio/world/rumble.ogg",
+      "type": "audio",
+      "size": 54306
+    },
+    "audio/world/rustle.ogg": {
+      "file": "audio/world/rustle.ogg",
+      "type": "audio",
+      "size": 14204
+    },
+    "audio/world/squall.ogg": {
+      "file": "audio/world/squall.ogg",
+      "type": "audio",
+      "size": 161042
+    },
+    "audio/world/surf.ogg": {
+      "file": "audio/world/surf.ogg",
+      "type": "audio",
+      "size": 153362
+    },
+    "audio/world/whistle.ogg": {
+      "file": "audio/world/whistle.ogg",
+      "type": "audio",
+      "size": 21165
+    },
     "backgrounds/bg_aq.webp": {
       "file": "backgrounds/bg_aq.webp",
       "width": 1600,
@@ -485,6 +610,16 @@
       "width": 413,
       "height": 440
     },
+    "buildings/building_cenarion_board.webp": {
+      "file": "buildings/building_cenarion_board.webp",
+      "width": 316,
+      "height": 320
+    },
+    "buildings/building_dwarf_board.webp": {
+      "file": "buildings/building_dwarf_board.webp",
+      "width": 318,
+      "height": 320
+    },
     "buildings/building_elf_board.webp": {
       "file": "buildings/building_elf_board.webp",
       "width": 451,
@@ -504,6 +639,16 @@
       "file": "buildings/building_orc_board.webp",
       "width": 429,
       "height": 440
+    },
+    "buildings/building_tauren_board.webp": {
+      "file": "buildings/building_tauren_board.webp",
+      "width": 320,
+      "height": 297
+    },
+    "buildings/building_undercity_board.webp": {
+      "file": "buildings/building_undercity_board.webp",
+      "width": 292,
+      "height": 320
     },
     "creatures/abomination.webp": {
       "file": "creatures/abomination.webp",
@@ -1882,6 +2027,31 @@
       "width": 416,
       "height": 440
     },
+    "gear/armory.webp": {
+      "file": "gear/armory.webp",
+      "width": 1024,
+      "height": 1024
+    },
+    "gear/armoryHall.webp": {
+      "file": "gear/armoryHall.webp",
+      "width": 1248,
+      "height": 832
+    },
+    "gear/headwear.webp": {
+      "file": "gear/headwear.webp",
+      "width": 768,
+      "height": 576
+    },
+    "gear/insignia.webp": {
+      "file": "gear/insignia.webp",
+      "width": 512,
+      "height": 512
+    },
+    "gear/mantles.webp": {
+      "file": "gear/mantles.webp",
+      "width": 1254,
+      "height": 1254
+    },
     "gear/off_book_t1.webp": {
       "file": "gear/off_book_t1.webp",
       "width": 308,
@@ -1956,6 +2126,16 @@
       "file": "gear/off_shield_t3.webp",
       "width": 196,
       "height": 280
+    },
+    "gear/outfitter.webp": {
+      "file": "gear/outfitter.webp",
+      "width": 1024,
+      "height": 768
+    },
+    "gear/shields.webp": {
+      "file": "gear/shields.webp",
+      "width": 1254,
+      "height": 1254
     },
     "gear/weapon_axe_t1.webp": {
       "file": "gear/weapon_axe_t1.webp",
@@ -2677,6 +2857,11 @@
       "width": 128,
       "height": 128
     },
+    "icons/bandage.webp": {
+      "file": "icons/bandage.webp",
+      "width": 128,
+      "height": 128
+    },
     "icons/banner.webp": {
       "file": "icons/banner.webp",
       "width": 128,
@@ -3362,6 +3547,11 @@
       "width": 128,
       "height": 128
     },
+    "icons/materials.webp": {
+      "file": "icons/materials.webp",
+      "width": 640,
+      "height": 640
+    },
     "icons/maul.webp": {
       "file": "icons/maul.webp",
       "width": 128,
@@ -3436,6 +3626,11 @@
       "file": "icons/nature-bolt.webp",
       "width": 128,
       "height": 128
+    },
+    "icons/notices.webp": {
+      "file": "icons/notices.webp",
+      "width": 1664,
+      "height": 936
     },
     "icons/overpower.webp": {
       "file": "icons/overpower.webp",
@@ -3797,6 +3992,11 @@
       "width": 128,
       "height": 128
     },
+    "icons/tales.webp": {
+      "file": "icons/tales.webp",
+      "width": 1536,
+      "height": 1152
+    },
     "icons/taunt.webp": {
       "file": "icons/taunt.webp",
       "width": 128,
@@ -3816,6 +4016,16 @@
       "file": "icons/totem.webp",
       "width": 128,
       "height": 128
+    },
+    "icons/townSigns.webp": {
+      "file": "icons/townSigns.webp",
+      "width": 512,
+      "height": 384
+    },
+    "icons/trades.webp": {
+      "file": "icons/trades.webp",
+      "width": 1254,
+      "height": 1254
     },
     "icons/tranquility.webp": {
       "file": "icons/tranquility.webp",
@@ -4106,6 +4316,166 @@
       "file": "machines/tent_wreck.webp",
       "width": 530,
       "height": 360
+    },
+    "map/byways.webp": {
+      "file": "map/byways.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    "map/caldera.webp": {
+      "file": "map/caldera.webp",
+      "width": 1254,
+      "height": 1254
+    },
+    "map/crags.webp": {
+      "file": "map/crags.webp",
+      "width": 1254,
+      "height": 1254
+    },
+    "map/crossroads.webp": {
+      "file": "map/crossroads.webp",
+      "width": 1672,
+      "height": 941
+    },
+    "map/gathering.webp": {
+      "file": "map/gathering.webp",
+      "width": 960,
+      "height": 720
+    },
+    "map/groves.webp": {
+      "file": "map/groves.webp",
+      "width": 1254,
+      "height": 1254
+    },
+    "map/keels.webp": {
+      "file": "map/keels.webp",
+      "width": 1254,
+      "height": 1254
+    },
+    "map/land/v9-atlas.png": {
+      "file": "map/land/v9-atlas.png",
+      "width": 272,
+      "height": 204
+    },
+    "map/land/v9-depth.png": {
+      "file": "map/land/v9-depth.png",
+      "width": 1920,
+      "height": 1700
+    },
+    "map/land/v9-icons0.webp": {
+      "file": "map/land/v9-icons0.webp",
+      "width": 2048,
+      "height": 2048
+    },
+    "map/land/v9-icons1.webp": {
+      "file": "map/land/v9-icons1.webp",
+      "width": 2048,
+      "height": 2048
+    },
+    "map/land/v9-icons2.webp": {
+      "file": "map/land/v9-icons2.webp",
+      "width": 2048,
+      "height": 2048
+    },
+    "map/land/v9-icons3.webp": {
+      "file": "map/land/v9-icons3.webp",
+      "width": 2048,
+      "height": 2048
+    },
+    "map/land/v9-land0.webp": {
+      "file": "map/land/v9-land0.webp",
+      "width": 2886,
+      "height": 2166
+    },
+    "map/land/v9-land1.webp": {
+      "file": "map/land/v9-land1.webp",
+      "width": 2886,
+      "height": 2166
+    },
+    "map/land/v9-land10.webp": {
+      "file": "map/land/v9-land10.webp",
+      "width": 2886,
+      "height": 2166
+    },
+    "map/land/v9-land11.webp": {
+      "file": "map/land/v9-land11.webp",
+      "width": 2886,
+      "height": 2166
+    },
+    "map/land/v9-land12.webp": {
+      "file": "map/land/v9-land12.webp",
+      "width": 2886,
+      "height": 2166
+    },
+    "map/land/v9-land13.webp": {
+      "file": "map/land/v9-land13.webp",
+      "width": 2886,
+      "height": 2166
+    },
+    "map/land/v9-land14.webp": {
+      "file": "map/land/v9-land14.webp",
+      "width": 2886,
+      "height": 2166
+    },
+    "map/land/v9-land15.webp": {
+      "file": "map/land/v9-land15.webp",
+      "width": 2886,
+      "height": 2166
+    },
+    "map/land/v9-land2.webp": {
+      "file": "map/land/v9-land2.webp",
+      "width": 2886,
+      "height": 2166
+    },
+    "map/land/v9-land3.webp": {
+      "file": "map/land/v9-land3.webp",
+      "width": 2886,
+      "height": 2166
+    },
+    "map/land/v9-land4.webp": {
+      "file": "map/land/v9-land4.webp",
+      "width": 2886,
+      "height": 2166
+    },
+    "map/land/v9-land5.webp": {
+      "file": "map/land/v9-land5.webp",
+      "width": 2886,
+      "height": 2166
+    },
+    "map/land/v9-land6.webp": {
+      "file": "map/land/v9-land6.webp",
+      "width": 2886,
+      "height": 2166
+    },
+    "map/land/v9-land7.webp": {
+      "file": "map/land/v9-land7.webp",
+      "width": 2886,
+      "height": 2166
+    },
+    "map/land/v9-land8.webp": {
+      "file": "map/land/v9-land8.webp",
+      "width": 2886,
+      "height": 2166
+    },
+    "map/land/v9-land9.webp": {
+      "file": "map/land/v9-land9.webp",
+      "width": 2886,
+      "height": 2166
+    },
+    "map/land/v9-surface.webp": {
+      "file": "map/land/v9-surface.webp",
+      "width": 1920,
+      "height": 1440
+    },
+    "map/ledges.webp": {
+      "file": "map/ledges.webp",
+      "width": 1254,
+      "height": 1254
+    },
+    "map/manors.webp": {
+      "file": "map/manors.webp",
+      "width": 1440,
+      "height": 960
     },
     "map/mo_board.webp": {
       "file": "map/mo_board.webp",
@@ -4532,20 +4902,155 @@
       "width": 105,
       "height": 200
     },
+    "map/outskirts.webp": {
+      "file": "map/outskirts.webp",
+      "width": 1448,
+      "height": 1086
+    },
+    "map/ridges.webp": {
+      "file": "map/ridges.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    "map/seaports.webp": {
+      "file": "map/seaports.webp",
+      "width": 1152,
+      "height": 1152
+    },
+    "map/surfaces.webp": {
+      "file": "map/surfaces.webp",
+      "width": 1254,
+      "height": 1254
+    },
     "map/twilight.webp": {
       "file": "map/twilight.webp",
       "width": 1672,
       "height": 941
+    },
+    "map/verges.webp": {
+      "file": "map/verges.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    "map/vessels.webp": {
+      "file": "map/vessels.webp",
+      "width": 1100,
+      "height": 1100
+    },
+    "map/waymarks.webp": {
+      "file": "map/waymarks.webp",
+      "width": 960,
+      "height": 720
     },
     "map/wildlands.webp": {
       "file": "map/wildlands.webp",
       "width": 1254,
       "height": 1254
     },
+    "map/woodlands.webp": {
+      "file": "map/woodlands.webp",
+      "width": 1254,
+      "height": 1254
+    },
+    "props/banners.webp": {
+      "file": "props/banners.webp",
+      "width": 768,
+      "height": 768
+    },
     "props/bone_pile.webp": {
       "file": "props/bone_pile.webp",
       "width": 290,
       "height": 260
+    },
+    "props/cover01.webp": {
+      "file": "props/cover01.webp",
+      "width": 768,
+      "height": 768
+    },
+    "props/cover02.webp": {
+      "file": "props/cover02.webp",
+      "width": 768,
+      "height": 768
+    },
+    "props/cover03.webp": {
+      "file": "props/cover03.webp",
+      "width": 768,
+      "height": 768
+    },
+    "props/cover04.webp": {
+      "file": "props/cover04.webp",
+      "width": 768,
+      "height": 768
+    },
+    "props/cover05.webp": {
+      "file": "props/cover05.webp",
+      "width": 768,
+      "height": 768
+    },
+    "props/cover06.webp": {
+      "file": "props/cover06.webp",
+      "width": 768,
+      "height": 768
+    },
+    "props/cover07.webp": {
+      "file": "props/cover07.webp",
+      "width": 768,
+      "height": 768
+    },
+    "props/cover08.webp": {
+      "file": "props/cover08.webp",
+      "width": 768,
+      "height": 768
+    },
+    "props/cover09.webp": {
+      "file": "props/cover09.webp",
+      "width": 768,
+      "height": 768
+    },
+    "props/cover10.webp": {
+      "file": "props/cover10.webp",
+      "width": 768,
+      "height": 768
+    },
+    "props/cover11.webp": {
+      "file": "props/cover11.webp",
+      "width": 768,
+      "height": 768
+    },
+    "props/cover12.webp": {
+      "file": "props/cover12.webp",
+      "width": 768,
+      "height": 768
+    },
+    "props/cover13.webp": {
+      "file": "props/cover13.webp",
+      "width": 768,
+      "height": 768
+    },
+    "props/cover14.webp": {
+      "file": "props/cover14.webp",
+      "width": 768,
+      "height": 768
+    },
+    "props/cover15.webp": {
+      "file": "props/cover15.webp",
+      "width": 768,
+      "height": 768
+    },
+    "props/cover16.webp": {
+      "file": "props/cover16.webp",
+      "width": 768,
+      "height": 768
+    },
+    "props/cover17.webp": {
+      "file": "props/cover17.webp",
+      "width": 768,
+      "height": 768
+    },
+    "props/cover18.webp": {
+      "file": "props/cover18.webp",
+      "width": 768,
+      "height": 768
     },
     "props/crates.webp": {
       "file": "props/crates.webp",
@@ -4556,6 +5061,16 @@
       "file": "props/crystal.webp",
       "width": 218,
       "height": 260
+    },
+    "props/escort.webp": {
+      "file": "props/escort.webp",
+      "width": 800,
+      "height": 800
+    },
+    "props/objectives.webp": {
+      "file": "props/objectives.webp",
+      "width": 1080,
+      "height": 1080
     },
     "props/pillar.webp": {
       "file": "props/pillar.webp",
@@ -4662,6 +5177,11 @@
       "width": 236,
       "height": 260
     },
+    "props/rescued.webp": {
+      "file": "props/rescued.webp",
+      "width": 800,
+      "height": 800
+    },
     "props/rock_1.webp": {
       "file": "props/rock_1.webp",
       "width": 315,
@@ -4671,6 +5191,11 @@
       "file": "props/rock_2.webp",
       "width": 279,
       "height": 260
+    },
+    "towns/roost.webp": {
+      "file": "towns/roost.webp",
+      "width": 800,
+      "height": 800
     },
     "towns/town_screen_astranaar.webp": {
       "file": "towns/town_screen_astranaar.webp",
@@ -4771,6 +5296,31 @@
       "file": "towns/town_screen_undercity.webp",
       "width": 1600,
       "height": 900
+    },
+    "towns/tram.webp": {
+      "file": "towns/tram.webp",
+      "width": 1368,
+      "height": 912
+    },
+    "ui/commands.webp": {
+      "file": "ui/commands.webp",
+      "width": 512,
+      "height": 512
+    },
+    "ui/crests.webp": {
+      "file": "ui/crests.webp",
+      "width": 640,
+      "height": 640
+    },
+    "ui/inscriptions.webp": {
+      "file": "ui/inscriptions.webp",
+      "width": 896,
+      "height": 896
+    },
+    "ui/ironbound.webp": {
+      "file": "ui/ironbound.webp",
+      "width": 640,
+      "height": 640
     }
   }
 }
