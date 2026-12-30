@@ -12114,8 +12114,8 @@
       "file": "map/daylight.webp",
       "width": 1671,
       "height": 941,
-      "rev": "326c2f9da8",
-      "size": 2462994
+      "rev": "ba7a57b310",
+      "size": 2401184
     },
     "map/deadwood.webp": {
       "file": "map/deadwood.webp",
@@ -12991,9 +12991,9 @@
     },
     "map/details/mcr_harvest.webp": {
       "file": "map/details/mcr_harvest.webp",
-      "width": 360,
-      "height": 408,
-      "rev": "01da552217"
+      "width": 565,
+      "height": 656,
+      "rev": "18ed39c260"
     },
     "map/details/mcr_kobold.webp": {
       "file": "map/details/mcr_kobold.webp",
@@ -13027,9 +13027,9 @@
     },
     "map/details/mcr_merc_headhunter.webp": {
       "file": "map/details/mcr_merc_headhunter.webp",
-      "width": 161,
-      "height": 210,
-      "rev": "46655e9417"
+      "width": 500,
+      "height": 680,
+      "rev": "836dbb1c5b"
     },
     "map/details/mcr_merc_priestess.webp": {
       "file": "map/details/mcr_merc_priestess.webp",
@@ -13087,9 +13087,9 @@
     },
     "map/details/mcr_pirate.webp": {
       "file": "map/details/mcr_pirate.webp",
-      "width": 360,
-      "height": 408,
-      "rev": "a28cb1e98f"
+      "width": 375,
+      "height": 441,
+      "rev": "d22388356d"
     },
     "map/details/mcr_quilboar.webp": {
       "file": "map/details/mcr_quilboar.webp",
@@ -13099,9 +13099,9 @@
     },
     "map/details/mcr_raptor.webp": {
       "file": "map/details/mcr_raptor.webp",
-      "width": 360,
-      "height": 408,
-      "rev": "4c6333ebf5"
+      "width": 503,
+      "height": 613,
+      "rev": "3e162c5d8e"
     },
     "map/details/mcr_rimeward.webp": {
       "file": "map/details/mcr_rimeward.webp",
@@ -13117,9 +13117,9 @@
     },
     "map/details/mcr_scarlet.webp": {
       "file": "map/details/mcr_scarlet.webp",
-      "width": 360,
-      "height": 408,
-      "rev": "9f2da5e4d2"
+      "width": 482,
+      "height": 591,
+      "rev": "c0bc1b060c"
     },
     "map/details/mcr_scorpid.webp": {
       "file": "map/details/mcr_scorpid.webp",
@@ -13135,9 +13135,9 @@
     },
     "map/details/mcr_skeleton.webp": {
       "file": "map/details/mcr_skeleton.webp",
-      "width": 360,
-      "height": 408,
-      "rev": "bc01a7df51"
+      "width": 453,
+      "height": 573,
+      "rev": "9b2bc27855"
     },
     "map/details/mcr_slime.webp": {
       "file": "map/details/mcr_slime.webp",
@@ -13153,9 +13153,9 @@
     },
     "map/details/mcr_syndicate.webp": {
       "file": "map/details/mcr_syndicate.webp",
-      "width": 360,
-      "height": 408,
-      "rev": "64631c3ee2"
+      "width": 503,
+      "height": 618,
+      "rev": "9164b25fad"
     },
     "map/details/mcr_tiger.webp": {
       "file": "map/details/mcr_tiger.webp",
@@ -13165,9 +13165,9 @@
     },
     "map/details/mcr_trogg.webp": {
       "file": "map/details/mcr_trogg.webp",
-      "width": 360,
-      "height": 408,
-      "rev": "bfe7c7db78"
+      "width": 466,
+      "height": 505,
+      "rev": "8386c46a07"
     },
     "map/details/mcr_troll.webp": {
       "file": "map/details/mcr_troll.webp",
@@ -13233,7 +13233,7 @@
       "file": "map/details/mo_chest.webp",
       "width": 224,
       "height": 196,
-      "rev": "45d2459f72"
+      "rev": "4369f12e47"
     },
     "map/details/mo_d_aq.webp": {
       "file": "map/details/mo_d_aq.webp",
@@ -13807,6 +13807,102 @@
       "rev": "cda0ecb80e",
       "size": 1224170
     },
+    "map/details/pack_abomination_1.webp": {
+      "file": "map/details/pack_abomination_1.webp",
+      "width": 227,
+      "height": 236,
+      "rev": "80deb62e65"
+    },
+    "map/details/pack_abomination_2.webp": {
+      "file": "map/details/pack_abomination_2.webp",
+      "width": 236,
+      "height": 235,
+      "rev": "142eb23a15"
+    },
+    "map/details/pack_abomination_3.webp": {
+      "file": "map/details/pack_abomination_3.webp",
+      "width": 236,
+      "height": 228,
+      "rev": "64612dad13"
+    },
+    "map/details/pack_abomination_4.webp": {
+      "file": "map/details/pack_abomination_4.webp",
+      "width": 206,
+      "height": 236,
+      "rev": "9bfd00b245"
+    },
+    "map/details/pack_bandit_1.webp": {
+      "file": "map/details/pack_bandit_1.webp",
+      "width": 159,
+      "height": 186,
+      "rev": "267fc092b3"
+    },
+    "map/details/pack_bandit_2.webp": {
+      "file": "map/details/pack_bandit_2.webp",
+      "width": 158,
+      "height": 186,
+      "rev": "ab1a886cbb"
+    },
+    "map/details/pack_basilisk_1.webp": {
+      "file": "map/details/pack_basilisk_1.webp",
+      "width": 188,
+      "height": 163,
+      "rev": "3eca5a91ed"
+    },
+    "map/details/pack_basilisk_2.webp": {
+      "file": "map/details/pack_basilisk_2.webp",
+      "width": 188,
+      "height": 155,
+      "rev": "6d4aa53b9e"
+    },
+    "map/details/pack_basilisk_3.webp": {
+      "file": "map/details/pack_basilisk_3.webp",
+      "width": 188,
+      "height": 157,
+      "rev": "e14ec930be"
+    },
+    "map/details/pack_bear_1.webp": {
+      "file": "map/details/pack_bear_1.webp",
+      "width": 377,
+      "height": 351,
+      "rev": "ad714f82a9"
+    },
+    "map/details/pack_bear_2.webp": {
+      "file": "map/details/pack_bear_2.webp",
+      "width": 348,
+      "height": 367,
+      "rev": "5b04d82991"
+    },
+    "map/details/pack_bear_3.webp": {
+      "file": "map/details/pack_bear_3.webp",
+      "width": 405,
+      "height": 349,
+      "rev": "caf176814b"
+    },
+    "map/details/pack_bear_4.webp": {
+      "file": "map/details/pack_bear_4.webp",
+      "width": 397,
+      "height": 392,
+      "rev": "9b71fc91d0"
+    },
+    "map/details/pack_blackrock_1.webp": {
+      "file": "map/details/pack_blackrock_1.webp",
+      "width": 190,
+      "height": 180,
+      "rev": "8660f3d7bf"
+    },
+    "map/details/pack_blackrock_2.webp": {
+      "file": "map/details/pack_blackrock_2.webp",
+      "width": 190,
+      "height": 170,
+      "rev": "d2122a3eb8"
+    },
+    "map/details/pack_blackrock_3.webp": {
+      "file": "map/details/pack_blackrock_3.webp",
+      "width": 190,
+      "height": 174,
+      "rev": "c5ddbdbfcd"
+    },
     "map/details/pack_boar_1.webp": {
       "file": "map/details/pack_boar_1.webp",
       "width": 321,
@@ -13830,6 +13926,282 @@
       "width": 318,
       "height": 260,
       "rev": "6e20b35c22"
+    },
+    "map/details/pack_centaur_1.webp": {
+      "file": "map/details/pack_centaur_1.webp",
+      "width": 225,
+      "height": 220,
+      "rev": "84eb0c8e3d"
+    },
+    "map/details/pack_centaur_2.webp": {
+      "file": "map/details/pack_centaur_2.webp",
+      "width": 225,
+      "height": 220,
+      "rev": "063f23acb9"
+    },
+    "map/details/pack_centaur_3.webp": {
+      "file": "map/details/pack_centaur_3.webp",
+      "width": 225,
+      "height": 210,
+      "rev": "50c6e00cf0"
+    },
+    "map/details/pack_crocolisk_1.webp": {
+      "file": "map/details/pack_crocolisk_1.webp",
+      "width": 389,
+      "height": 363,
+      "rev": "e21a87ca1a"
+    },
+    "map/details/pack_crocolisk_2.webp": {
+      "file": "map/details/pack_crocolisk_2.webp",
+      "width": 399,
+      "height": 332,
+      "rev": "0c36825955"
+    },
+    "map/details/pack_crocolisk_3.webp": {
+      "file": "map/details/pack_crocolisk_3.webp",
+      "width": 397,
+      "height": 341,
+      "rev": "5971bae12d"
+    },
+    "map/details/pack_crocolisk_4.webp": {
+      "file": "map/details/pack_crocolisk_4.webp",
+      "width": 393,
+      "height": 372,
+      "rev": "2c03219935"
+    },
+    "map/details/pack_darkiron_1.webp": {
+      "file": "map/details/pack_darkiron_1.webp",
+      "width": 175,
+      "height": 164,
+      "rev": "227e725850"
+    },
+    "map/details/pack_darkiron_2.webp": {
+      "file": "map/details/pack_darkiron_2.webp",
+      "width": 155,
+      "height": 175,
+      "rev": "06b7b765b7"
+    },
+    "map/details/pack_darkiron_3.webp": {
+      "file": "map/details/pack_darkiron_3.webp",
+      "width": 175,
+      "height": 170,
+      "rev": "e246f5102a"
+    },
+    "map/details/pack_demon_1.webp": {
+      "file": "map/details/pack_demon_1.webp",
+      "width": 204,
+      "height": 203,
+      "rev": "73b89b2c39"
+    },
+    "map/details/pack_demon_2.webp": {
+      "file": "map/details/pack_demon_2.webp",
+      "width": 204,
+      "height": 199,
+      "rev": "5e20c77ace"
+    },
+    "map/details/pack_demon_3.webp": {
+      "file": "map/details/pack_demon_3.webp",
+      "width": 204,
+      "height": 188,
+      "rev": "49f536a59d"
+    },
+    "map/details/pack_demon_4.webp": {
+      "file": "map/details/pack_demon_4.webp",
+      "width": 204,
+      "height": 190,
+      "rev": "99217f5598"
+    },
+    "map/details/pack_dragonkin_1.webp": {
+      "file": "map/details/pack_dragonkin_1.webp",
+      "width": 230,
+      "height": 231,
+      "rev": "d3b4086087"
+    },
+    "map/details/pack_dragonkin_2.webp": {
+      "file": "map/details/pack_dragonkin_2.webp",
+      "width": 231,
+      "height": 192,
+      "rev": "a472c53057"
+    },
+    "map/details/pack_dragonkin_3.webp": {
+      "file": "map/details/pack_dragonkin_3.webp",
+      "width": 231,
+      "height": 174,
+      "rev": "b1219b6c6b"
+    },
+    "map/details/pack_dragonkin_4.webp": {
+      "file": "map/details/pack_dragonkin_4.webp",
+      "width": 231,
+      "height": 215,
+      "rev": "039f70789b"
+    },
+    "map/details/pack_earth_elemental_1.webp": {
+      "file": "map/details/pack_earth_elemental_1.webp",
+      "width": 218,
+      "height": 229,
+      "rev": "048d5ef2a3"
+    },
+    "map/details/pack_earth_elemental_2.webp": {
+      "file": "map/details/pack_earth_elemental_2.webp",
+      "width": 219,
+      "height": 229,
+      "rev": "f228983523"
+    },
+    "map/details/pack_earth_elemental_3.webp": {
+      "file": "map/details/pack_earth_elemental_3.webp",
+      "width": 222,
+      "height": 229,
+      "rev": "ff68878277"
+    },
+    "map/details/pack_earth_elemental_4.webp": {
+      "file": "map/details/pack_earth_elemental_4.webp",
+      "width": 213,
+      "height": 229,
+      "rev": "79adda4d3a"
+    },
+    "map/details/pack_elemental_fire_small_1.webp": {
+      "file": "map/details/pack_elemental_fire_small_1.webp",
+      "width": 153,
+      "height": 184,
+      "rev": "e2d4446e1c"
+    },
+    "map/details/pack_elemental_fire_small_2.webp": {
+      "file": "map/details/pack_elemental_fire_small_2.webp",
+      "width": 160,
+      "height": 184,
+      "rev": "ad32806d86"
+    },
+    "map/details/pack_elemental_fire_small_3.webp": {
+      "file": "map/details/pack_elemental_fire_small_3.webp",
+      "width": 160,
+      "height": 184,
+      "rev": "b8b927ccb0"
+    },
+    "map/details/pack_elemental_fire_small_4.webp": {
+      "file": "map/details/pack_elemental_fire_small_4.webp",
+      "width": 167,
+      "height": 184,
+      "rev": "409ed2211f"
+    },
+    "map/details/pack_frostmane_1.webp": {
+      "file": "map/details/pack_frostmane_1.webp",
+      "width": 190,
+      "height": 188,
+      "rev": "87fca0a466"
+    },
+    "map/details/pack_frostmane_2.webp": {
+      "file": "map/details/pack_frostmane_2.webp",
+      "width": 190,
+      "height": 183,
+      "rev": "26f15d54cd"
+    },
+    "map/details/pack_furbolg_1.webp": {
+      "file": "map/details/pack_furbolg_1.webp",
+      "width": 198,
+      "height": 211,
+      "rev": "a922e489cc"
+    },
+    "map/details/pack_furbolg_2.webp": {
+      "file": "map/details/pack_furbolg_2.webp",
+      "width": 200,
+      "height": 211,
+      "rev": "e13412713d"
+    },
+    "map/details/pack_furbolg_3.webp": {
+      "file": "map/details/pack_furbolg_3.webp",
+      "width": 199,
+      "height": 211,
+      "rev": "c981ccbb93"
+    },
+    "map/details/pack_furbolg_4.webp": {
+      "file": "map/details/pack_furbolg_4.webp",
+      "width": 211,
+      "height": 205,
+      "rev": "63cb0e889f"
+    },
+    "map/details/pack_gargoyle_1.webp": {
+      "file": "map/details/pack_gargoyle_1.webp",
+      "width": 197,
+      "height": 192,
+      "rev": "cd16932afb"
+    },
+    "map/details/pack_gargoyle_2.webp": {
+      "file": "map/details/pack_gargoyle_2.webp",
+      "width": 197,
+      "height": 185,
+      "rev": "fb67eea23d"
+    },
+    "map/details/pack_gargoyle_3.webp": {
+      "file": "map/details/pack_gargoyle_3.webp",
+      "width": 197,
+      "height": 167,
+      "rev": "7e51e01f1a"
+    },
+    "map/details/pack_gargoyle_4.webp": {
+      "file": "map/details/pack_gargoyle_4.webp",
+      "width": 197,
+      "height": 172,
+      "rev": "69cb65a546"
+    },
+    "map/details/pack_ghost_1.webp": {
+      "file": "map/details/pack_ghost_1.webp",
+      "width": 147,
+      "height": 180,
+      "rev": "4684ef353e"
+    },
+    "map/details/pack_ghost_2.webp": {
+      "file": "map/details/pack_ghost_2.webp",
+      "width": 155,
+      "height": 180,
+      "rev": "77f21468a2"
+    },
+    "map/details/pack_ghost_3.webp": {
+      "file": "map/details/pack_ghost_3.webp",
+      "width": 155,
+      "height": 180,
+      "rev": "edb946fa0c"
+    },
+    "map/details/pack_ghost_4.webp": {
+      "file": "map/details/pack_ghost_4.webp",
+      "width": 158,
+      "height": 180,
+      "rev": "2e36294b0a"
+    },
+    "map/details/pack_ghoul_1.webp": {
+      "file": "map/details/pack_ghoul_1.webp",
+      "width": 372,
+      "height": 382,
+      "rev": "d175824b6b"
+    },
+    "map/details/pack_ghoul_2.webp": {
+      "file": "map/details/pack_ghoul_2.webp",
+      "width": 368,
+      "height": 433,
+      "rev": "05ce63eca4"
+    },
+    "map/details/pack_ghoul_3.webp": {
+      "file": "map/details/pack_ghoul_3.webp",
+      "width": 394,
+      "height": 354,
+      "rev": "e5a9020f28"
+    },
+    "map/details/pack_gnoll_1.webp": {
+      "file": "map/details/pack_gnoll_1.webp",
+      "width": 192,
+      "height": 191,
+      "rev": "d81aafda5d"
+    },
+    "map/details/pack_gnoll_2.webp": {
+      "file": "map/details/pack_gnoll_2.webp",
+      "width": 179,
+      "height": 192,
+      "rev": "169a405a86"
+    },
+    "map/details/pack_gnoll_3.webp": {
+      "file": "map/details/pack_gnoll_3.webp",
+      "width": 190,
+      "height": 192,
+      "rev": "c93c10ef16"
     },
     "map/details/pack_gorilla_1.webp": {
       "file": "map/details/pack_gorilla_1.webp",
@@ -13855,6 +14227,42 @@
       "height": 415,
       "rev": "b382c03d91"
     },
+    "map/details/pack_harpy_1.webp": {
+      "file": "map/details/pack_harpy_1.webp",
+      "width": 188,
+      "height": 182,
+      "rev": "849da0f852"
+    },
+    "map/details/pack_harpy_2.webp": {
+      "file": "map/details/pack_harpy_2.webp",
+      "width": 169,
+      "height": 188,
+      "rev": "dba5a6b314"
+    },
+    "map/details/pack_harpy_3.webp": {
+      "file": "map/details/pack_harpy_3.webp",
+      "width": 172,
+      "height": 188,
+      "rev": "d91aeeb62a"
+    },
+    "map/details/pack_harpy_4.webp": {
+      "file": "map/details/pack_harpy_4.webp",
+      "width": 183,
+      "height": 188,
+      "rev": "bbafd4fbfc"
+    },
+    "map/details/pack_kobold_1.webp": {
+      "file": "map/details/pack_kobold_1.webp",
+      "width": 142,
+      "height": 159,
+      "rev": "9fd1d89a55"
+    },
+    "map/details/pack_kobold_2.webp": {
+      "file": "map/details/pack_kobold_2.webp",
+      "width": 159,
+      "height": 153,
+      "rev": "d42424a0bd"
+    },
     "map/details/pack_merc_apothecary_1.webp": {
       "file": "map/details/pack_merc_apothecary_1.webp",
       "width": 351,
@@ -13863,9 +14271,9 @@
     },
     "map/details/pack_merc_apothecary_2.webp": {
       "file": "map/details/pack_merc_apothecary_2.webp",
-      "width": 355,
-      "height": 459,
-      "rev": "1899be35c4"
+      "width": 389,
+      "height": 504,
+      "rev": "d5ef7973c2"
     },
     "map/details/pack_merc_grunt_1.webp": {
       "file": "map/details/pack_merc_grunt_1.webp",
@@ -13875,9 +14283,9 @@
     },
     "map/details/pack_merc_grunt_2.webp": {
       "file": "map/details/pack_merc_grunt_2.webp",
-      "width": 397,
-      "height": 470,
-      "rev": "850c156788"
+      "width": 384,
+      "height": 494,
+      "rev": "d5b946f954"
     },
     "map/details/pack_merc_grunt_3.webp": {
       "file": "map/details/pack_merc_grunt_3.webp",
@@ -13893,9 +14301,9 @@
     },
     "map/details/pack_merc_guard_2.webp": {
       "file": "map/details/pack_merc_guard_2.webp",
-      "width": 366,
-      "height": 475,
-      "rev": "e34948dcca"
+      "width": 682,
+      "height": 870,
+      "rev": "840c32ce07"
     },
     "map/details/pack_merc_guard_3.webp": {
       "file": "map/details/pack_merc_guard_3.webp",
@@ -13929,15 +14337,15 @@
     },
     "map/details/pack_merc_rifleman_2.webp": {
       "file": "map/details/pack_merc_rifleman_2.webp",
-      "width": 435,
-      "height": 410,
-      "rev": "86d51960d6"
+      "width": 732,
+      "height": 752,
+      "rev": "540763357d"
     },
     "map/details/pack_merc_tauren_1.webp": {
       "file": "map/details/pack_merc_tauren_1.webp",
-      "width": 438,
-      "height": 516,
-      "rev": "87528c7551"
+      "width": 517,
+      "height": 598,
+      "rev": "e0c2dc8e81"
     },
     "map/details/pack_merc_tauren_2.webp": {
       "file": "map/details/pack_merc_tauren_2.webp",
@@ -13950,6 +14358,48 @@
       "width": 474,
       "height": 501,
       "rev": "2298d9c91b"
+    },
+    "map/details/pack_murloc_1.webp": {
+      "file": "map/details/pack_murloc_1.webp",
+      "width": 167,
+      "height": 158,
+      "rev": "8ef64e2682"
+    },
+    "map/details/pack_murloc_2.webp": {
+      "file": "map/details/pack_murloc_2.webp",
+      "width": 166,
+      "height": 167,
+      "rev": "8a70186d09"
+    },
+    "map/details/pack_murloc_3.webp": {
+      "file": "map/details/pack_murloc_3.webp",
+      "width": 167,
+      "height": 163,
+      "rev": "86f4105e85"
+    },
+    "map/details/pack_naga_1.webp": {
+      "file": "map/details/pack_naga_1.webp",
+      "width": 346,
+      "height": 508,
+      "rev": "9e2998bd0b"
+    },
+    "map/details/pack_naga_2.webp": {
+      "file": "map/details/pack_naga_2.webp",
+      "width": 436,
+      "height": 423,
+      "rev": "93287252c2"
+    },
+    "map/details/pack_naga_3.webp": {
+      "file": "map/details/pack_naga_3.webp",
+      "width": 321,
+      "height": 523,
+      "rev": "d675241271"
+    },
+    "map/details/pack_naga_4.webp": {
+      "file": "map/details/pack_naga_4.webp",
+      "width": 427,
+      "height": 473,
+      "rev": "e73a9cfe52"
     },
     "map/details/pack_nightsaber_1.webp": {
       "file": "map/details/pack_nightsaber_1.webp",
@@ -13975,6 +14425,96 @@
       "height": 265,
       "rev": "45fb6bcf49"
     },
+    "map/details/pack_ogre_1.webp": {
+      "file": "map/details/pack_ogre_1.webp",
+      "width": 219,
+      "height": 240,
+      "rev": "1cb19069f3"
+    },
+    "map/details/pack_ogre_2.webp": {
+      "file": "map/details/pack_ogre_2.webp",
+      "width": 206,
+      "height": 240,
+      "rev": "1f3186a70d"
+    },
+    "map/details/pack_ogre_3.webp": {
+      "file": "map/details/pack_ogre_3.webp",
+      "width": 220,
+      "height": 240,
+      "rev": "fcbc778a40"
+    },
+    "map/details/pack_ogre_4.webp": {
+      "file": "map/details/pack_ogre_4.webp",
+      "width": 207,
+      "height": 240,
+      "rev": "5bc2e93bef"
+    },
+    "map/details/pack_panther_1.webp": {
+      "file": "map/details/pack_panther_1.webp",
+      "width": 198,
+      "height": 163,
+      "rev": "2078e51bbf"
+    },
+    "map/details/pack_panther_2.webp": {
+      "file": "map/details/pack_panther_2.webp",
+      "width": 198,
+      "height": 161,
+      "rev": "2b74bd0c1b"
+    },
+    "map/details/pack_panther_3.webp": {
+      "file": "map/details/pack_panther_3.webp",
+      "width": 198,
+      "height": 143,
+      "rev": "484766ac11"
+    },
+    "map/details/pack_panther_4.webp": {
+      "file": "map/details/pack_panther_4.webp",
+      "width": 198,
+      "height": 150,
+      "rev": "f4c7ad996f"
+    },
+    "map/details/pack_pirate_1.webp": {
+      "file": "map/details/pack_pirate_1.webp",
+      "width": 358,
+      "height": 429,
+      "rev": "5d056ec720"
+    },
+    "map/details/pack_pirate_2.webp": {
+      "file": "map/details/pack_pirate_2.webp",
+      "width": 271,
+      "height": 426,
+      "rev": "2229aa9938"
+    },
+    "map/details/pack_pirate_3.webp": {
+      "file": "map/details/pack_pirate_3.webp",
+      "width": 319,
+      "height": 429,
+      "rev": "67295043ff"
+    },
+    "map/details/pack_pirate_4.webp": {
+      "file": "map/details/pack_pirate_4.webp",
+      "width": 300,
+      "height": 440,
+      "rev": "617ec6bc8b"
+    },
+    "map/details/pack_quilboar_1.webp": {
+      "file": "map/details/pack_quilboar_1.webp",
+      "width": 185,
+      "height": 178,
+      "rev": "4070d565d6"
+    },
+    "map/details/pack_quilboar_2.webp": {
+      "file": "map/details/pack_quilboar_2.webp",
+      "width": 185,
+      "height": 181,
+      "rev": "635d9e0acd"
+    },
+    "map/details/pack_quilboar_3.webp": {
+      "file": "map/details/pack_quilboar_3.webp",
+      "width": 185,
+      "height": 178,
+      "rev": "e62793fed0"
+    },
     "map/details/pack_raptor_1.webp": {
       "file": "map/details/pack_raptor_1.webp",
       "width": 377,
@@ -13983,15 +14523,297 @@
     },
     "map/details/pack_raptor_2.webp": {
       "file": "map/details/pack_raptor_2.webp",
-      "width": 411,
-      "height": 288,
-      "rev": "0e18b7b366"
+      "width": 597,
+      "height": 469,
+      "rev": "0af8354673"
     },
     "map/details/pack_raptor_3.webp": {
       "file": "map/details/pack_raptor_3.webp",
       "width": 376,
       "height": 389,
       "rev": "9fd528fa67"
+    },
+    "map/details/pack_satyr_1.webp": {
+      "file": "map/details/pack_satyr_1.webp",
+      "width": 189,
+      "height": 196,
+      "rev": "696059490c"
+    },
+    "map/details/pack_satyr_2.webp": {
+      "file": "map/details/pack_satyr_2.webp",
+      "width": 196,
+      "height": 181,
+      "rev": "89d07033bc"
+    },
+    "map/details/pack_satyr_3.webp": {
+      "file": "map/details/pack_satyr_3.webp",
+      "width": 166,
+      "height": 196,
+      "rev": "13b6159f69"
+    },
+    "map/details/pack_scarlet_1.webp": {
+      "file": "map/details/pack_scarlet_1.webp",
+      "width": 172,
+      "height": 196,
+      "rev": "6411a0907e"
+    },
+    "map/details/pack_scarlet_2.webp": {
+      "file": "map/details/pack_scarlet_2.webp",
+      "width": 175,
+      "height": 196,
+      "rev": "06d4ce8aaa"
+    },
+    "map/details/pack_scarlet_3.webp": {
+      "file": "map/details/pack_scarlet_3.webp",
+      "width": 177,
+      "height": 196,
+      "rev": "b10001f550"
+    },
+    "map/details/pack_scarlet_4.webp": {
+      "file": "map/details/pack_scarlet_4.webp",
+      "width": 181,
+      "height": 196,
+      "rev": "68002d7872"
+    },
+    "map/details/pack_scorpid_1.webp": {
+      "file": "map/details/pack_scorpid_1.webp",
+      "width": 176,
+      "height": 169,
+      "rev": "2570ef2363"
+    },
+    "map/details/pack_scorpid_2.webp": {
+      "file": "map/details/pack_scorpid_2.webp",
+      "width": 176,
+      "height": 158,
+      "rev": "aec8548c4a"
+    },
+    "map/details/pack_scorpid_3.webp": {
+      "file": "map/details/pack_scorpid_3.webp",
+      "width": 176,
+      "height": 167,
+      "rev": "645f4796b8"
+    },
+    "map/details/pack_scorpid_4.webp": {
+      "file": "map/details/pack_scorpid_4.webp",
+      "width": 176,
+      "height": 169,
+      "rev": "96227ce699"
+    },
+    "map/details/pack_silithid_1.webp": {
+      "file": "map/details/pack_silithid_1.webp",
+      "width": 199,
+      "height": 165,
+      "rev": "ffbd5f7f69"
+    },
+    "map/details/pack_silithid_2.webp": {
+      "file": "map/details/pack_silithid_2.webp",
+      "width": 199,
+      "height": 171,
+      "rev": "3419165550"
+    },
+    "map/details/pack_silithid_3.webp": {
+      "file": "map/details/pack_silithid_3.webp",
+      "width": 199,
+      "height": 175,
+      "rev": "63f395638e"
+    },
+    "map/details/pack_silithid_4.webp": {
+      "file": "map/details/pack_silithid_4.webp",
+      "width": 199,
+      "height": 169,
+      "rev": "2e9b620850"
+    },
+    "map/details/pack_skeleton_1.webp": {
+      "file": "map/details/pack_skeleton_1.webp",
+      "width": 171,
+      "height": 188,
+      "rev": "b969ed6025"
+    },
+    "map/details/pack_skeleton_2.webp": {
+      "file": "map/details/pack_skeleton_2.webp",
+      "width": 188,
+      "height": 176,
+      "rev": "84189d1bfc"
+    },
+    "map/details/pack_skeleton_3.webp": {
+      "file": "map/details/pack_skeleton_3.webp",
+      "width": 171,
+      "height": 188,
+      "rev": "3889817da2"
+    },
+    "map/details/pack_slime_1.webp": {
+      "file": "map/details/pack_slime_1.webp",
+      "width": 174,
+      "height": 159,
+      "rev": "7f33af30ae"
+    },
+    "map/details/pack_slime_2.webp": {
+      "file": "map/details/pack_slime_2.webp",
+      "width": 174,
+      "height": 158,
+      "rev": "cdda2db0a6"
+    },
+    "map/details/pack_slime_3.webp": {
+      "file": "map/details/pack_slime_3.webp",
+      "width": 174,
+      "height": 160,
+      "rev": "03e1c734a9"
+    },
+    "map/details/pack_spiderling_1.webp": {
+      "file": "map/details/pack_spiderling_1.webp",
+      "width": 168,
+      "height": 135,
+      "rev": "e8815244ae"
+    },
+    "map/details/pack_spiderling_2.webp": {
+      "file": "map/details/pack_spiderling_2.webp",
+      "width": 168,
+      "height": 137,
+      "rev": "352a695726"
+    },
+    "map/details/pack_spiderling_3.webp": {
+      "file": "map/details/pack_spiderling_3.webp",
+      "width": 168,
+      "height": 138,
+      "rev": "941c17e107"
+    },
+    "map/details/pack_spiderling_4.webp": {
+      "file": "map/details/pack_spiderling_4.webp",
+      "width": 168,
+      "height": 130,
+      "rev": "866cd0ba3e"
+    },
+    "map/details/pack_syndicate_1.webp": {
+      "file": "map/details/pack_syndicate_1.webp",
+      "width": 166,
+      "height": 188,
+      "rev": "cbbcb756c8"
+    },
+    "map/details/pack_syndicate_2.webp": {
+      "file": "map/details/pack_syndicate_2.webp",
+      "width": 162,
+      "height": 188,
+      "rev": "49ef664ccb"
+    },
+    "map/details/pack_syndicate_3.webp": {
+      "file": "map/details/pack_syndicate_3.webp",
+      "width": 154,
+      "height": 188,
+      "rev": "c2921496aa"
+    },
+    "map/details/pack_syndicate_4.webp": {
+      "file": "map/details/pack_syndicate_4.webp",
+      "width": 168,
+      "height": 188,
+      "rev": "4a927905fd"
+    },
+    "map/details/pack_trogg_1.webp": {
+      "file": "map/details/pack_trogg_1.webp",
+      "width": 373,
+      "height": 415,
+      "rev": "b8dc225e01"
+    },
+    "map/details/pack_trogg_2.webp": {
+      "file": "map/details/pack_trogg_2.webp",
+      "width": 352,
+      "height": 436,
+      "rev": "825c8fe6d0"
+    },
+    "map/details/pack_troll_1.webp": {
+      "file": "map/details/pack_troll_1.webp",
+      "width": 200,
+      "height": 191,
+      "rev": "8464a5fa0f"
+    },
+    "map/details/pack_troll_2.webp": {
+      "file": "map/details/pack_troll_2.webp",
+      "width": 200,
+      "height": 197,
+      "rev": "a734988f08"
+    },
+    "map/details/pack_troll_3.webp": {
+      "file": "map/details/pack_troll_3.webp",
+      "width": 192,
+      "height": 200,
+      "rev": "216566d360"
+    },
+    "map/details/pack_troll_4.webp": {
+      "file": "map/details/pack_troll_4.webp",
+      "width": 200,
+      "height": 199,
+      "rev": "4e0806b1a8"
+    },
+    "map/details/pack_twilight_1.webp": {
+      "file": "map/details/pack_twilight_1.webp",
+      "width": 173,
+      "height": 184,
+      "rev": "a92dce498c"
+    },
+    "map/details/pack_twilight_2.webp": {
+      "file": "map/details/pack_twilight_2.webp",
+      "width": 150,
+      "height": 184,
+      "rev": "79ffd44db1"
+    },
+    "map/details/pack_twilight_3.webp": {
+      "file": "map/details/pack_twilight_3.webp",
+      "width": 178,
+      "height": 184,
+      "rev": "433828f18a"
+    },
+    "map/details/pack_twilight_4.webp": {
+      "file": "map/details/pack_twilight_4.webp",
+      "width": 184,
+      "height": 176,
+      "rev": "dd7bb6a906"
+    },
+    "map/details/pack_venture_1.webp": {
+      "file": "map/details/pack_venture_1.webp",
+      "width": 152,
+      "height": 162,
+      "rev": "a973a98ef9"
+    },
+    "map/details/pack_venture_2.webp": {
+      "file": "map/details/pack_venture_2.webp",
+      "width": 162,
+      "height": 160,
+      "rev": "11bb89a84b"
+    },
+    "map/details/pack_venture_3.webp": {
+      "file": "map/details/pack_venture_3.webp",
+      "width": 145,
+      "height": 162,
+      "rev": "2c3d748d7b"
+    },
+    "map/details/pack_venture_4.webp": {
+      "file": "map/details/pack_venture_4.webp",
+      "width": 162,
+      "height": 143,
+      "rev": "186508cda7"
+    },
+    "map/details/pack_whelp_1.webp": {
+      "file": "map/details/pack_whelp_1.webp",
+      "width": 168,
+      "height": 132,
+      "rev": "6512d460bb"
+    },
+    "map/details/pack_whelp_2.webp": {
+      "file": "map/details/pack_whelp_2.webp",
+      "width": 168,
+      "height": 145,
+      "rev": "d0fa62aa48"
+    },
+    "map/details/pack_whelp_3.webp": {
+      "file": "map/details/pack_whelp_3.webp",
+      "width": 168,
+      "height": 139,
+      "rev": "6462506c1f"
+    },
+    "map/details/pack_whelp_4.webp": {
+      "file": "map/details/pack_whelp_4.webp",
+      "width": 168,
+      "height": 146,
+      "rev": "cf4b3a412a"
     },
     "map/details/pack_wolf_1.webp": {
       "file": "map/details/pack_wolf_1.webp",
@@ -14010,6 +14832,42 @@
       "width": 331,
       "height": 234,
       "rev": "83904b723e"
+    },
+    "map/details/pack_worgen_1.webp": {
+      "file": "map/details/pack_worgen_1.webp",
+      "width": 180,
+      "height": 197,
+      "rev": "278f66d313"
+    },
+    "map/details/pack_worgen_2.webp": {
+      "file": "map/details/pack_worgen_2.webp",
+      "width": 190,
+      "height": 197,
+      "rev": "2cf970e57e"
+    },
+    "map/details/pack_yeti_1.webp": {
+      "file": "map/details/pack_yeti_1.webp",
+      "width": 246,
+      "height": 244,
+      "rev": "1e9096091c"
+    },
+    "map/details/pack_yeti_2.webp": {
+      "file": "map/details/pack_yeti_2.webp",
+      "width": 246,
+      "height": 235,
+      "rev": "e1a26e6c9c"
+    },
+    "map/details/pack_yeti_3.webp": {
+      "file": "map/details/pack_yeti_3.webp",
+      "width": 246,
+      "height": 240,
+      "rev": "f5aadb8734"
+    },
+    "map/details/pack_yeti_4.webp": {
+      "file": "map/details/pack_yeti_4.webp",
+      "width": 246,
+      "height": 227,
+      "rev": "47a4f77e37"
     },
     "map/details/palms.webp": {
       "file": "map/details/palms.webp",
@@ -14039,86 +14897,86 @@
       "file": "map/details/ridge_11.webp",
       "width": 1088,
       "height": 1088,
-      "rev": "a6b4d0654e"
+      "rev": "9a20175e53"
     },
     "map/details/ridge_12.webp": {
       "file": "map/details/ridge_12.webp",
       "width": 1440,
       "height": 1440,
-      "rev": "2834b40f75"
+      "rev": "8663b7aa2a"
     },
     "map/details/ridge_13.webp": {
       "file": "map/details/ridge_13.webp",
       "width": 1600,
       "height": 1600,
-      "rev": "dfb2ef3f1d"
+      "rev": "a686aa5cb0"
     },
     "map/details/ridge_14.webp": {
       "file": "map/details/ridge_14.webp",
       "width": 1504,
       "height": 1504,
-      "rev": "4bc7157798"
+      "rev": "f04f2a1f3a"
     },
     "map/details/ridge_15.webp": {
       "file": "map/details/ridge_15.webp",
       "width": 1664,
       "height": 1664,
-      "rev": "7759cbcb9a",
-      "size": 1125416
+      "rev": "ddf5e082da",
+      "size": 1052228
     },
     "map/details/ridge_16.webp": {
       "file": "map/details/ridge_16.webp",
       "width": 1440,
       "height": 1440,
-      "rev": "d1bcc3ebf1"
+      "rev": "374b39fc38"
     },
     "map/details/ridge_17.webp": {
       "file": "map/details/ridge_17.webp",
       "width": 1184,
       "height": 1184,
-      "rev": "c662817d48"
+      "rev": "8fb85fb173"
     },
     "map/details/ridge_18.webp": {
       "file": "map/details/ridge_18.webp",
       "width": 1152,
       "height": 1152,
-      "rev": "b608f2dfb1"
+      "rev": "281485d11a"
     },
     "map/details/ridge_19.webp": {
       "file": "map/details/ridge_19.webp",
       "width": 1440,
       "height": 1440,
-      "rev": "3297d6897f"
+      "rev": "f15188dbc4"
     },
     "map/details/ridge_2.webp": {
       "file": "map/details/ridge_2.webp",
       "width": 1120,
       "height": 1120,
-      "rev": "9496a881e8"
+      "rev": "655a332715"
     },
     "map/details/ridge_20.webp": {
       "file": "map/details/ridge_20.webp",
       "width": 1216,
       "height": 1216,
-      "rev": "a32d491fe4"
+      "rev": "8f4d94ae4c"
     },
     "map/details/ridge_21.webp": {
       "file": "map/details/ridge_21.webp",
       "width": 1408,
       "height": 1408,
-      "rev": "7fa5691eef"
+      "rev": "46d0f263b5"
     },
     "map/details/ridge_22.webp": {
       "file": "map/details/ridge_22.webp",
       "width": 1376,
       "height": 1376,
-      "rev": "84656dc455"
+      "rev": "2f799d7caa"
     },
     "map/details/ridge_23.webp": {
       "file": "map/details/ridge_23.webp",
       "width": 1408,
       "height": 1408,
-      "rev": "1666c6f543"
+      "rev": "d601f508de"
     },
     "map/details/ridge_24.webp": {
       "file": "map/details/ridge_24.webp",
@@ -14148,31 +15006,31 @@
       "file": "map/details/ridge_28.webp",
       "width": 1504,
       "height": 1504,
-      "rev": "e26565e7bc"
+      "rev": "96c3d6e205"
     },
     "map/details/ridge_29.webp": {
       "file": "map/details/ridge_29.webp",
       "width": 1344,
       "height": 1344,
-      "rev": "37882ec4c3"
+      "rev": "24730b8160"
     },
     "map/details/ridge_3.webp": {
       "file": "map/details/ridge_3.webp",
       "width": 1216,
       "height": 1216,
-      "rev": "ef406ea0d3"
+      "rev": "30b4404552"
     },
     "map/details/ridge_30.webp": {
       "file": "map/details/ridge_30.webp",
       "width": 1376,
       "height": 1376,
-      "rev": "1ea380410f"
+      "rev": "c99f2b8134"
     },
     "map/details/ridge_31.webp": {
       "file": "map/details/ridge_31.webp",
       "width": 1152,
       "height": 1152,
-      "rev": "8bcfcde7f0"
+      "rev": "4f94b086fd"
     },
     "map/details/ridge_32.webp": {
       "file": "map/details/ridge_32.webp",
@@ -14202,19 +15060,19 @@
       "file": "map/details/ridge_36.webp",
       "width": 1664,
       "height": 1664,
-      "rev": "8a344d53a8"
+      "rev": "a839a33e0e"
     },
     "map/details/ridge_37.webp": {
       "file": "map/details/ridge_37.webp",
       "width": 1504,
       "height": 1504,
-      "rev": "efade8f7b8"
+      "rev": "a5e8e4be45"
     },
     "map/details/ridge_38.webp": {
       "file": "map/details/ridge_38.webp",
       "width": 1568,
       "height": 1568,
-      "rev": "b55fc0c2de"
+      "rev": "f8db1df971"
     },
     "map/details/ridge_39.webp": {
       "file": "map/details/ridge_39.webp",
@@ -14226,19 +15084,19 @@
       "file": "map/details/ridge_4.webp",
       "width": 1600,
       "height": 1600,
-      "rev": "2b54f12d96"
+      "rev": "5dec1127e3"
     },
     "map/details/ridge_42.webp": {
       "file": "map/details/ridge_42.webp",
       "width": 1344,
       "height": 1344,
-      "rev": "8bb95ee9ec"
+      "rev": "fa2d7ed5be"
     },
     "map/details/ridge_5.webp": {
       "file": "map/details/ridge_5.webp",
       "width": 1504,
       "height": 1504,
-      "rev": "b34784b343"
+      "rev": "6ac724da12"
     },
     "map/details/ridge_6.webp": {
       "file": "map/details/ridge_6.webp",
@@ -14256,14 +15114,14 @@
       "file": "map/details/ridge_8.webp",
       "width": 1536,
       "height": 1536,
-      "rev": "e57cfd0617",
-      "size": 1213792
+      "rev": "f6431f444e",
+      "size": 1147012
     },
     "map/details/ridge_9.webp": {
       "file": "map/details/ridge_9.webp",
       "width": 1504,
       "height": 1504,
-      "rev": "c931531ede"
+      "rev": "ed4a1a44c2"
     },
     "map/details/river_posts.webp": {
       "file": "map/details/river_posts.webp",
@@ -15193,6 +16051,13 @@
       "rev": "b384a1c31d",
       "size": 1140050
     },
+    "map/details/watch_ravine.webp": {
+      "file": "map/details/watch_ravine.webp",
+      "width": 2172,
+      "height": 450,
+      "rev": "3ba85ec0f4",
+      "size": 1055562
+    },
     "map/details/worn_steps.webp": {
       "file": "map/details/worn_steps.webp",
       "width": 1254,
@@ -15777,8 +16642,8 @@
       "file": "map/land/near/v9-235.webp",
       "width": 2016,
       "height": 1516,
-      "rev": "f29598b565",
-      "size": 1139224
+      "rev": "0f32e8f573",
+      "size": 1136208
     },
     "map/land/near/v9-236.webp": {
       "file": "map/land/near/v9-236.webp",
@@ -15873,14 +16738,14 @@
       "file": "map/land/near/v9-261.webp",
       "width": 2016,
       "height": 1516,
-      "rev": "3837ac6518",
-      "size": 1227110
+      "rev": "e46d803076",
+      "size": 1227072
     },
     "map/land/near/v9-262.webp": {
       "file": "map/land/near/v9-262.webp",
       "width": 2016,
       "height": 1516,
-      "rev": "3f69f1520e"
+      "rev": "baf7b21ac5"
     },
     "map/land/near/v9-263.webp": {
       "file": "map/land/near/v9-263.webp",
@@ -16019,15 +16884,15 @@
       "file": "map/land/near/v9-295.webp",
       "width": 2016,
       "height": 1516,
-      "rev": "be25c6b12d",
-      "size": 1185012
+      "rev": "b4ef67f5e7",
+      "size": 1185448
     },
     "map/land/near/v9-296.webp": {
       "file": "map/land/near/v9-296.webp",
       "width": 2016,
       "height": 1516,
-      "rev": "6a3a61f68a",
-      "size": 1203130
+      "rev": "92354c50f9",
+      "size": 1207788
     },
     "map/land/near/v9-297.webp": {
       "file": "map/land/near/v9-297.webp",
@@ -16156,14 +17021,14 @@
       "file": "map/land/near/v9-325.webp",
       "width": 2016,
       "height": 1516,
-      "rev": "4d3eedbdec",
-      "size": 1105460
+      "rev": "536088442a",
+      "size": 1105422
     },
     "map/land/near/v9-326.webp": {
       "file": "map/land/near/v9-326.webp",
       "width": 2016,
       "height": 1516,
-      "rev": "38adef4f30"
+      "rev": "de83388bd0"
     },
     "map/land/near/v9-327.webp": {
       "file": "map/land/near/v9-327.webp",
@@ -16222,15 +17087,15 @@
       "file": "map/land/near/v9-337.webp",
       "width": 2016,
       "height": 1516,
-      "rev": "40ef63b937",
-      "size": 1178918
+      "rev": "3d4aff9aec",
+      "size": 1178822
     },
     "map/land/near/v9-338.webp": {
       "file": "map/land/near/v9-338.webp",
       "width": 2016,
       "height": 1516,
-      "rev": "bf0da11441",
-      "size": 1220382
+      "rev": "650337b764",
+      "size": 1216218
     },
     "map/land/near/v9-339.webp": {
       "file": "map/land/near/v9-339.webp",
@@ -16334,15 +17199,15 @@
       "file": "map/land/near/v9-367.webp",
       "width": 2016,
       "height": 1516,
-      "rev": "435afb42d4",
-      "size": 1203256
+      "rev": "acf3123039",
+      "size": 1212166
     },
     "map/land/near/v9-368.webp": {
       "file": "map/land/near/v9-368.webp",
       "width": 2016,
       "height": 1516,
-      "rev": "32583b803a",
-      "size": 1218646
+      "rev": "87dc8534b8",
+      "size": 1249086
     },
     "map/land/near/v9-369.webp": {
       "file": "map/land/near/v9-369.webp",
@@ -16424,8 +17289,8 @@
       "file": "map/land/near/v9-395.webp",
       "width": 2016,
       "height": 1516,
-      "rev": "026a0c3de6",
-      "size": 1176254
+      "rev": "af624ab4bc",
+      "size": 1178726
     },
     "map/land/near/v9-396.webp": {
       "file": "map/land/near/v9-396.webp",
@@ -16438,8 +17303,8 @@
       "file": "map/land/near/v9-397.webp",
       "width": 2016,
       "height": 1516,
-      "rev": "8d31be870d",
-      "size": 1176696
+      "rev": "00d752b5e7",
+      "size": 1180676
     },
     "map/land/near/v9-398.webp": {
       "file": "map/land/near/v9-398.webp",
@@ -16581,7 +17446,7 @@
       "file": "map/land/near/v9-441.webp",
       "width": 2016,
       "height": 1516,
-      "rev": "1240920c51"
+      "rev": "c9adccb8d8"
     },
     "map/land/near/v9-442.webp": {
       "file": "map/land/near/v9-442.webp",
@@ -16593,7 +17458,7 @@
       "file": "map/land/near/v9-443.webp",
       "width": 2016,
       "height": 1516,
-      "rev": "be3f8a0548"
+      "rev": "d793749ddd"
     },
     "map/land/near/v9-444.webp": {
       "file": "map/land/near/v9-444.webp",
@@ -16611,8 +17476,8 @@
       "file": "map/land/near/v9-446.webp",
       "width": 2016,
       "height": 1516,
-      "rev": "780e8080cd",
-      "size": 1045054
+      "rev": "0042d62a46",
+      "size": 1046922
     },
     "map/land/near/v9-447.webp": {
       "file": "map/land/near/v9-447.webp",
@@ -16642,8 +17507,8 @@
       "file": "map/land/near/v9-453.webp",
       "width": 2016,
       "height": 1516,
-      "rev": "5fd44ebd86",
-      "size": 1128148
+      "rev": "a3f7a437f7",
+      "size": 1138932
     },
     "map/land/near/v9-454.webp": {
       "file": "map/land/near/v9-454.webp",
@@ -17044,14 +17909,14 @@
       "file": "map/land/near/v9-561.webp",
       "width": 2016,
       "height": 1516,
-      "rev": "80999febb4"
+      "rev": "01e1dd9236"
     },
     "map/land/near/v9-562.webp": {
       "file": "map/land/near/v9-562.webp",
       "width": 2016,
       "height": 1516,
-      "rev": "fd270cb755",
-      "size": 1080182
+      "rev": "174d871b08",
+      "size": 1096352
     },
     "map/land/near/v9-563.webp": {
       "file": "map/land/near/v9-563.webp",
@@ -17107,15 +17972,15 @@
       "file": "map/land/near/v9-574.webp",
       "width": 2016,
       "height": 1516,
-      "rev": "da9cf44eea",
-      "size": 1063604
+      "rev": "2c6d5f4987",
+      "size": 1064290
     },
     "map/land/near/v9-575.webp": {
       "file": "map/land/near/v9-575.webp",
       "width": 2016,
       "height": 1516,
-      "rev": "fdc86123c1",
-      "size": 1068740
+      "rev": "f9753a1e7a",
+      "size": 1068778
     },
     "map/land/near/v9-576.webp": {
       "file": "map/land/near/v9-576.webp",
@@ -17216,15 +18081,15 @@
       "file": "map/land/near/v9-604.webp",
       "width": 2016,
       "height": 1516,
-      "rev": "0d3e7de4aa",
-      "size": 1307014
+      "rev": "ba075fd63a",
+      "size": 1349636
     },
     "map/land/near/v9-605.webp": {
       "file": "map/land/near/v9-605.webp",
       "width": 2016,
       "height": 1516,
-      "rev": "8a9e676aa7",
-      "size": 1176234
+      "rev": "d50c113132",
+      "size": 1180060
     },
     "map/land/near/v9-606.webp": {
       "file": "map/land/near/v9-606.webp",
@@ -17300,13 +18165,13 @@
       "file": "map/land/near/v9-625.webp",
       "width": 2016,
       "height": 1516,
-      "rev": "d73567486d"
+      "rev": "aee38c0d0a"
     },
     "map/land/near/v9-626.webp": {
       "file": "map/land/near/v9-626.webp",
       "width": 2016,
       "height": 1516,
-      "rev": "14085ec7c4"
+      "rev": "1b2379f3e4"
     },
     "map/land/near/v9-627.webp": {
       "file": "map/land/near/v9-627.webp",
@@ -17424,27 +18289,27 @@
       "file": "map/land/near/v9-653.webp",
       "width": 2016,
       "height": 1516,
-      "rev": "76331c51ed",
-      "size": 1191474
+      "rev": "0b14cac0c9",
+      "size": 1192196
     },
     "map/land/near/v9-654.webp": {
       "file": "map/land/near/v9-654.webp",
       "width": 2016,
       "height": 1516,
-      "rev": "7e02e204de",
-      "size": 1086402
+      "rev": "fbbaab4092",
+      "size": 1094518
     },
     "map/land/near/v9-655.webp": {
       "file": "map/land/near/v9-655.webp",
       "width": 2016,
       "height": 1516,
-      "rev": "a90ff2a3ec"
+      "rev": "1cacdd2775"
     },
     "map/land/near/v9-656.webp": {
       "file": "map/land/near/v9-656.webp",
       "width": 2016,
       "height": 1516,
-      "rev": "671dbfe6ee"
+      "rev": "0c77c6c5c4"
     },
     "map/land/near/v9-657.webp": {
       "file": "map/land/near/v9-657.webp",
@@ -17542,15 +18407,15 @@
       "file": "map/land/near/v9-683.webp",
       "width": 2016,
       "height": 1516,
-      "rev": "ba61869ba4",
-      "size": 1207538
+      "rev": "13d50540fd",
+      "size": 1207666
     },
     "map/land/near/v9-684.webp": {
       "file": "map/land/near/v9-684.webp",
       "width": 2016,
       "height": 1516,
-      "rev": "439d4fae95",
-      "size": 1195852
+      "rev": "5c5aac3659",
+      "size": 1191942
     },
     "map/land/near/v9-685.webp": {
       "file": "map/land/near/v9-685.webp",
@@ -17608,8 +18473,8 @@
       "file": "map/land/near/v9-695.webp",
       "width": 2016,
       "height": 1516,
-      "rev": "d42e288527",
-      "size": 1151406
+      "rev": "23d14a9eab",
+      "size": 1168566
     },
     "map/land/near/v9-696.webp": {
       "file": "map/land/near/v9-696.webp",
@@ -17628,13 +18493,13 @@
       "file": "map/land/near/v9-698.webp",
       "width": 2016,
       "height": 1516,
-      "rev": "accd491360"
+      "rev": "5c4da76e0d"
     },
     "map/land/near/v9-699.webp": {
       "file": "map/land/near/v9-699.webp",
       "width": 2016,
       "height": 1516,
-      "rev": "263240c958"
+      "rev": "89ff7a9bb7"
     },
     "map/land/near/v9-710.webp": {
       "file": "map/land/near/v9-710.webp",
@@ -17659,15 +18524,15 @@
       "file": "map/land/near/v9-713.webp",
       "width": 2016,
       "height": 1516,
-      "rev": "b4b0dd9ae2",
-      "size": 1258444
+      "rev": "32b80ae099",
+      "size": 1261872
     },
     "map/land/near/v9-714.webp": {
       "file": "map/land/near/v9-714.webp",
       "width": 2016,
       "height": 1516,
-      "rev": "2e3fe2c00d",
-      "size": 1126362
+      "rev": "afd13c1c38",
+      "size": 1133480
     },
     "map/land/near/v9-715.webp": {
       "file": "map/land/near/v9-715.webp",
@@ -17745,13 +18610,13 @@
       "file": "map/land/near/v9-728.webp",
       "width": 2016,
       "height": 1516,
-      "rev": "d8865f1fa8"
+      "rev": "77b57c2cb3"
     },
     "map/land/near/v9-729.webp": {
       "file": "map/land/near/v9-729.webp",
       "width": 2016,
       "height": 1516,
-      "rev": "cfa9db242b"
+      "rev": "bf9bbc595b"
     },
     "map/land/near/v9-741.webp": {
       "file": "map/land/near/v9-741.webp",
@@ -18234,14 +19099,14 @@
       "file": "map/land/v9-atlas.png",
       "width": 272,
       "height": 204,
-      "rev": "736f3dc3d4"
+      "rev": "14eb3b8380"
     },
     "map/land/v9-depth.png": {
       "file": "map/land/v9-depth.png",
       "width": 3328,
       "height": 2756,
-      "rev": "ca75721d50",
-      "size": 3108694
+      "rev": "c427380a8c",
+      "size": 2806716
     },
     "map/land/v9-depth.webp": {
       "file": "map/land/v9-depth.webp",
@@ -18401,15 +19266,15 @@
       "file": "map/land/v9-land27.webp",
       "width": 2016,
       "height": 1516,
-      "rev": "21536f6200",
-      "size": 1399802
+      "rev": "2c12fbe849",
+      "size": 1399456
     },
     "map/land/v9-land28.webp": {
       "file": "map/land/v9-land28.webp",
       "width": 2016,
       "height": 1516,
-      "rev": "8a019974e0",
-      "size": 1595388
+      "rev": "9aae3ce1ea",
+      "size": 1594864
     },
     "map/land/v9-land29.webp": {
       "file": "map/land/v9-land29.webp",
@@ -18440,8 +19305,8 @@
       "file": "map/land/v9-land32.webp",
       "width": 2016,
       "height": 1516,
-      "rev": "51dfbca6f2",
-      "size": 1610710
+      "rev": "50174a4ddf",
+      "size": 1609674
     },
     "map/land/v9-land33.webp": {
       "file": "map/land/v9-land33.webp",
@@ -18478,8 +19343,8 @@
       "file": "map/land/v9-land38.webp",
       "width": 2016,
       "height": 1516,
-      "rev": "0a8e31fc1e",
-      "size": 1386018
+      "rev": "1a88f010ec",
+      "size": 1384368
     },
     "map/land/v9-land39.webp": {
       "file": "map/land/v9-land39.webp",
@@ -18503,15 +19368,15 @@
       "file": "map/land/v9-land41.webp",
       "width": 2016,
       "height": 1516,
-      "rev": "8c29a1a3dc",
-      "size": 1643306
+      "rev": "0cd8175317",
+      "size": 1642660
     },
     "map/land/v9-land42.webp": {
       "file": "map/land/v9-land42.webp",
       "width": 2016,
       "height": 1516,
-      "rev": "724b5b3468",
-      "size": 1600876
+      "rev": "9bc3a6d543",
+      "size": 1600218
     },
     "map/land/v9-land43.webp": {
       "file": "map/land/v9-land43.webp",
@@ -18541,14 +19406,14 @@
       "file": "map/land/v9-land47.webp",
       "width": 2016,
       "height": 1516,
-      "rev": "b0e4d1b61e"
+      "rev": "044267807c"
     },
     "map/land/v9-land48.webp": {
       "file": "map/land/v9-land48.webp",
       "width": 2016,
       "height": 1516,
-      "rev": "f42cbb73e8",
-      "size": 1388224
+      "rev": "2eabfead16",
+      "size": 1388206
     },
     "map/land/v9-land49.webp": {
       "file": "map/land/v9-land49.webp",
@@ -18572,8 +19437,8 @@
       "file": "map/land/v9-land51.webp",
       "width": 2016,
       "height": 1516,
-      "rev": "ad8faea664",
-      "size": 1632290
+      "rev": "bc0bb0e3bc",
+      "size": 1632740
     },
     "map/land/v9-land52.webp": {
       "file": "map/land/v9-land52.webp",
@@ -18642,8 +19507,8 @@
       "file": "map/land/v9-land61.webp",
       "width": 2016,
       "height": 1516,
-      "rev": "23456d9436",
-      "size": 1660340
+      "rev": "75f366818c",
+      "size": 1659350
     },
     "map/land/v9-land62.webp": {
       "file": "map/land/v9-land62.webp",
@@ -18680,15 +19545,15 @@
       "file": "map/land/v9-land67.webp",
       "width": 2016,
       "height": 1516,
-      "rev": "42d40aa6a5",
-      "size": 1393998
+      "rev": "156050e1eb",
+      "size": 1394546
     },
     "map/land/v9-land68.webp": {
       "file": "map/land/v9-land68.webp",
       "width": 2016,
       "height": 1516,
-      "rev": "ed42b6f58a",
-      "size": 1386726
+      "rev": "98163c76d3",
+      "size": 1386992
     },
     "map/land/v9-land69.webp": {
       "file": "map/land/v9-land69.webp",
@@ -18712,21 +19577,21 @@
       "file": "map/land/v9-land71.webp",
       "width": 2016,
       "height": 1516,
-      "rev": "e3b8dcaa86",
-      "size": 1684598
+      "rev": "0cd0b3631a",
+      "size": 1683976
     },
     "map/land/v9-land72.webp": {
       "file": "map/land/v9-land72.webp",
       "width": 2016,
       "height": 1516,
-      "rev": "2eba2d326d",
-      "size": 1621188
+      "rev": "ddb6ef0e1c",
+      "size": 1621242
     },
     "map/land/v9-land73.webp": {
       "file": "map/land/v9-land73.webp",
       "width": 2016,
       "height": 1516,
-      "rev": "5a2a408bd1"
+      "rev": "2dfbb8f4dc"
     },
     "map/land/v9-land74.webp": {
       "file": "map/land/v9-land74.webp",
@@ -18750,15 +19615,15 @@
       "file": "map/land/v9-land77.webp",
       "width": 2016,
       "height": 1516,
-      "rev": "08c380a820",
-      "size": 1536042
+      "rev": "83fff64948",
+      "size": 1535922
     },
     "map/land/v9-land78.webp": {
       "file": "map/land/v9-land78.webp",
       "width": 2016,
       "height": 1516,
-      "rev": "d7d57c3add",
-      "size": 1502676
+      "rev": "1cf9a7642c",
+      "size": 1498436
     },
     "map/land/v9-land79.webp": {
       "file": "map/land/v9-land79.webp",
@@ -18789,14 +19654,14 @@
       "file": "map/land/v9-land82.webp",
       "width": 2016,
       "height": 1516,
-      "rev": "607217f0bd",
-      "size": 1355296
+      "rev": "8b59192d10",
+      "size": 1355396
     },
     "map/land/v9-land83.webp": {
       "file": "map/land/v9-land83.webp",
       "width": 2016,
       "height": 1516,
-      "rev": "1e68b6a85c"
+      "rev": "83bce4d5b8"
     },
     "map/land/v9-land84.webp": {
       "file": "map/land/v9-land84.webp",
@@ -18904,8 +19769,8 @@
       "file": "map/land/v9-surface.webp",
       "width": 3328,
       "height": 2496,
-      "rev": "6b390d38c5",
-      "size": 1912472
+      "rev": "9a60094708",
+      "size": 1911514
     },
     "map/landmarks.webp": {
       "file": "map/landmarks.webp",
@@ -18977,7 +19842,7 @@
       "file": "map/mo_chest.webp",
       "width": 148,
       "height": 160,
-      "rev": "10cc9e36b8"
+      "rev": "8f577c6cfb"
     },
     "map/mo_d_aq.webp": {
       "file": "map/mo_d_aq.webp",
@@ -19511,8 +20376,8 @@
       "file": "map/moonlit.webp",
       "width": 1672,
       "height": 941,
-      "rev": "80434b57f7",
-      "size": 2363176
+      "rev": "838f43dc0e",
+      "size": 2313458
     },
     "map/moorland.webp": {
       "file": "map/moorland.webp",
@@ -19554,8 +20419,8 @@
       "file": "map/passage/heights.webp",
       "width": 2376,
       "height": 2376,
-      "rev": "32764c91c3",
-      "size": 3054244
+      "rev": "ab78921505",
+      "size": 2847548
     },
     "map/passage/saddles.webp": {
       "file": "map/passage/saddles.webp",
@@ -19647,11 +20512,17 @@
       "height": 1254,
       "rev": "6f3be666d4"
     },
+    "map/standby_camps.webp": {
+      "file": "map/standby_camps.webp",
+      "width": 700,
+      "height": 800,
+      "rev": "892650df69"
+    },
     "map/standby_figures.webp": {
       "file": "map/standby_figures.webp",
       "width": 700,
-      "height": 800,
-      "rev": "590862cb02"
+      "height": 1200,
+      "rev": "c319460f03"
     },
     "map/standby_relief.webp": {
       "file": "map/standby_relief.webp",
@@ -19659,6 +20530,12 @@
       "height": 1148,
       "rev": "e61918d63f",
       "size": 2073166
+    },
+    "map/standby_scouts.webp": {
+      "file": "map/standby_scouts.webp",
+      "width": 700,
+      "height": 1000,
+      "rev": "a5b46a4b37"
     },
     "map/sunken.webp": {
       "file": "map/sunken.webp",
@@ -19670,8 +20547,8 @@
       "file": "map/sunrise.webp",
       "width": 1672,
       "height": 941,
-      "rev": "2ae0857d58",
-      "size": 2388936
+      "rev": "c5e17295b6",
+      "size": 2326362
     },
     "map/surfaces.webp": {
       "file": "map/surfaces.webp",
@@ -19707,8 +20584,8 @@
       "file": "map/twilight.webp",
       "width": 1672,
       "height": 941,
-      "rev": "b31fafdf79",
-      "size": 2348508
+      "rev": "cc41ebf7b0",
+      "size": 2302876
     },
     "map/verges.webp": {
       "file": "map/verges.webp",
@@ -25910,6 +26787,13 @@
       "height": 724,
       "rev": "224ffcad25",
       "size": 1182698
+    },
+    "map/details/lava_shelves.webp": {
+      "file": "map/details/lava_shelves.webp",
+      "width": 1254,
+      "height": 1254,
+      "rev": "7f49c05ca0",
+      "size": 563680
     }
   }
 }
